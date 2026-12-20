@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-20",
+  "prints": [
+    {
+      "id": "morel-lamp",
+      "name": "Morel lamp",
+      "finished": "2026-12-13",
+      "note": "Smoother bottom edge, 15 scallops",
+      "ratio": 0.3733,
+      "sides": ["front", "right", "back", "left"],
+      "facts": [["Height", "300 mm"], ["Cap", "113×105×190 mm"], ["Stem", "104×104×116 mm"], ["Mesh", "1.7M triangles"]]
+    }
+  ]
+}

@@ -9,6 +9,15 @@
       "ratio": 0.3733,
       "sides": ["front", "right", "back", "left"],
       "facts": [["Height", "300 mm"], ["Cap", "113×105×190 mm"], ["Stem", "104×104×116 mm"], ["Mesh", "1.7M triangles"]]
+    },
+    {
+      "id": "lightning-staff",
+      "name": "Lightning staff",
+      "finished": "2026-11-28",
+      "note": "v3: resin lightning in the top four parts",
+      "ratio": 0.145,
+      "sides": ["front", "right", "back", "left"],
+      "facts": [["Height", "163 cm"], ["Parts", "8 prints"], ["Filament", "1.33 kg"], ["Resin", "50 ml"]]
     }
   ]
 }
